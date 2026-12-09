@@ -1,0 +1,451 @@
+
+[
+    {
+        "id": "Ori",
+        "name": "Orion",
+        "description": "The Hunter",
+        "hemisphere": "Celestial equator",
+        "symbol": "🏹",
+        "overview": "Orion is one of the most recognizable constellations in the night sky. Its distinctive pattern includes three bright stars forming Orion's Belt, surrounded by several prominent stars.",
+        "astronomy": {
+            "family": "Orion family",
+            "area": "Approximately 594 square degrees",
+            "brightestStar": "Rigel",
+            "notableStars": [
+                "Betelgeuse",
+                "Rigel",
+                "Bellatrix",
+                "Saiph",
+                "Alnitak",
+                "Alnilam",
+                "Mintaka"
+            ],
+            "interestingFact": "The Orion Nebula, located below Orion's Belt, is a vast region where new stars are forming."
+        },
+        "mythology": {
+            "origin": "Greek mythology",
+            "story": "Orion was a mighty hunter in Greek mythology. According to one famous account, he was the son of Poseidon and possessed extraordinary strength. His story became connected with the goddess Artemis and the events surrounding his death. Zeus eventually placed Orion among the stars."
+        },
+        "lore": {
+            "cultures": [
+                {
+                    "name": "Ancient Greece",
+                    "story": "Orion represented a great hunter, and his celestial position was associated with several myths involving Artemis and the scorpion."
+                },
+                {
+                    "name": "Ancient Egypt",
+                    "story": "Orion was associated with Osiris, the god connected with the afterlife and resurrection. The constellation held religious and symbolic significance."
+                },
+                {
+                    "name": "Tamil traditions",
+                    "story": "Star patterns have been interpreted differently across Tamil and wider Indian sky traditions. We will add carefully sourced regional interpretations as this archive expands."
+                }
+            ]
+        }
+    },
+
+    {
+        "id": "Cas",
+        "name": "Cassiopeia",
+        "description": "A vain queen's W-shaped throne, circling the northern pole opposite the Big Dipper.",
+        "hemisphere": "Northern",
+        "symbol": "👑",
+        "overview": "Five bright stars zigzag into a W (or an M, depending on the hour) across a rich stretch of the Milky Way. Cassiopeia sits roughly opposite the Big Dipper across Polaris, so when one is low the other is high, making it a useful signpost for finding the northern pole. For observers at mid-northern latitudes, it never sets.",
+        "astronomy": {
+            "family": "Perseus family",
+            "area": "About 598 square degrees",
+            "brightestStar": "Schedar (α Cas), magnitude about 2.2. The variable star γ Cas fluctuates enough to rival it at times.",
+            "notableStars": [
+                "Schedar (α Cas): An orange giant roughly 230 light-years away.",
+                "Caph (β Cas): A yellow-white star about 55 light-years away and one of the closer bright stars in the W.",
+                "Gamma Cassiopeiae (γ Cas): A fast-spinning Be star about 550 light-years away that sheds a disk of gas. It is the prototype of a class of irregular variable stars.",
+                "Rho Cassiopeiae (ρ Cas): A rare yellow hypergiant that has undergone occasional dramatic dimmings. Its estimated distance is roughly 10,000 light-years.",
+                "Cassiopeia A: The remains of a massive star's explosion about 11,000 light-years away. It is the youngest known supernova remnant in the Milky Way.",
+                "Tycho's Supernova (SN 1572): A stellar explosion that appeared in November 1572 and rivalled Venus in brightness.",
+                "M52, M103 and NGC 457 (the Owl Cluster): Open star clusters that are good binocular targets.",
+                "Heart Nebula (IC 1805) and Soul Nebula (IC 1848): Star-forming regions located within the constellation."
+            ],
+            "interestingFact": "In 1572, Tycho Brahe watched a new star blaze up in Cassiopeia. He found that it showed no measurable parallax, meaning it lay beyond the Moon. This challenged the ancient belief that the heavens never changed. Its remnant is still being studied, while Cassiopeia A, which exploded about a century later, is now among the brightest radio sources in the sky."
+        },
+        "mythology": {
+            "origin": "Greek mythology, as part of the Perseus and Andromeda cycle.",
+            "story": "Cassiopeia was the queen of Aethiopia and the wife of King Cepheus. Proud of her beauty, she boasted that she or her daughter Andromeda was more beautiful than the sea nymphs known as the Nereids. Angered by this insult, Poseidon sent a sea monster called Cetus to terrorise their kingdom. To save their people, Andromeda was chained to a rock as an offering to the monster. The hero Perseus eventually rescued her and married her. After these events, Cassiopeia was placed among the stars. In some versions of the myth, her celestial throne is positioned so that she circles the pole upside down, serving as a reminder of her vanity."
+        },
+        "lore": {
+            "cultures": [
+                {
+                    "name": "Arabic",
+                    "story": "The name Caph comes from the Arabic word kaff, meaning hand. In an older Arabic star tradition, the stars of Cassiopeia were associated with a hand, sometimes imagined as stained or dyed."
+                },
+                {
+                    "name": "Indian and Tamil sky traditions",
+                    "story": "Unverified: Unlike some other prominent star patterns, a distinct traditional Indian or Tamil figure for the W-shaped pattern of Cassiopeia is not clearly established in the sources used for this archive."
+                }
+            ]
+        }
+    },
+    {
+        "id": "Sco",
+        "name": "Scorpius",
+        "description": "A scorpion curling across the southern summer sky, with a red supergiant for a heart.",
+        "hemisphere": "Southern",
+        "symbol": "🦂",
+        "overview": "One of the few constellations that closely resembles the creature it represents, Scorpius has a bright red heart, a row of claws and a long curling tail ending in a stinger. It lies along the zodiac in a dense region of the Milky Way, close to the direction of the galactic centre, which lies just across the border in Sagittarius.",
+        "astronomy": {
+            "family": "Zodiac family",
+            "area": "About 497 square degrees",
+            "brightestStar": "Antares (α Sco), magnitude about 1.06, slightly variable.",
+            "notableStars": [
+                "Antares (α Sco): A red supergiant roughly 550 light-years away, hundreds of times the Sun's diameter. Its name means roughly rival of Mars, referring to its similar reddish colour.",
+                "Shaula (λ Sco): The stinger of the scorpion, about 570 light-years away and the second-brightest star in the constellation.",
+                "Dschubba (δ Sco): A Be star that experienced a noticeable brightening around the year 2000.",
+                "Acrab or Graffias (β Sco): A multiple-star system located in the claws of the scorpion.",
+                "M4: One of the closest globular clusters to Earth, located close to Antares in the sky.",
+                "M6 (the Butterfly Cluster) and M7 (Ptolemy's Cluster): Open clusters near the scorpion's stinger that can be seen with the naked eye under dark skies.",
+                "Scorpius X-1: The first X-ray source discovered outside the Solar System, detected in 1962."
+            ],
+            "interestingFact": "The discovery of Scorpius X-1 in 1962 helped establish the field of X-ray astronomy. Its detection came from a rocket-borne X-ray experiment, and the work contributed to the research that earned Riccardo Giacconi a share of the 2002 Nobel Prize in Physics."
+        },
+        "mythology": {
+            "origin": "Greek mythology, particularly the stories involving the hunter Orion.",
+            "story": "Orion was a mighty hunter who boasted that he could defeat every creature on Earth. In one version of the tale, Gaia sent a giant scorpion to stop him. In another, Artemis sent the creature after Orion. The scorpion eventually defeated the hunter. Zeus placed both Orion and Scorpius among the stars, but positioned them on opposite sides of the sky. As a result, Orion disappears below the horizon as Scorpius rises, ensuring that the hunter and the scorpion never occupy the night sky together."
+        },
+        "lore": {
+            "cultures": [
+                {
+                    "name": "Mesopotamian (Babylonian)",
+                    "story": "Long before the Greek stories of Orion, the ancient Babylonians already recognised a scorpion in this region of the sky. The constellation appears in Babylonian astronomical texts under the name MUL.GIR.TAB, showing that the scorpion has been part of humanity's sky traditions for thousands of years."
+                },
+                {
+                    "name": "Polynesian (Māori and Hawaiian)",
+                    "story": "In several Polynesian traditions, the curved tail of Scorpius is seen as the great fishhook of the demigod Māui. According to the stories, Māui used his magical hook to pull islands up from the ocean. The details and names of the story vary across island communities."
+                },
+                {
+                    "name": "Chinese",
+                    "story": "In traditional Chinese astronomy, Antares was known as the Heart star, belonging to the lunar mansion Xin and forming part of the Azure Dragon of the East. It was also associated with the Great Fire, serving as a seasonal marker in the traditional calendar."
+                },
+                {
+                    "name": "Indian and Tamil sky traditions",
+                    "story": "In Indian astronomy, this region of the zodiac is known as Vrischika, corresponding to Viruchigam in Tamil. Antares is associated with the lunar mansion Jyeshtha, known as Kettai in Tamil. Other stars in the region are associated with Anuradha (Anusham) and Mula (Moolam). The Tamil solar month Karthigai corresponds to the Sun's passage through Vrischika."
+                }
+            ]
+        }
+    },
+    {
+        "id": "UMa",
+        "name": "Ursa Major",
+        "description": "The Great Bear, home of the Big Dipper and the sky's most famous naked-eye double star.",
+        "hemisphere": "Northern",
+        "symbol": "🐻",
+        "overview": "Ursa Major is the third-largest of the 88 recognised constellations. Most people recognise only a part of it: the seven bright stars forming the Big Dipper, also known as the Plough in Britain. The Big Dipper is an asterism, an informal star pattern, rather than a constellation on its own. Its two outer bowl stars point towards Polaris, making it one of the best-known guides for finding the northern pole.",
+        "astronomy": {
+            "family": "Ursa Major family",
+            "area": "About 1,280 square degrees, making it the third-largest constellation.",
+            "brightestStar": "Alioth (ε UMa), magnitude about 1.8.",
+            "notableStars": [
+                "Dubhe (α UMa) and Merak (β UMa): Known as the Pointer Stars because a line drawn through them leads towards Polaris. The name Dubhe comes from the Arabic word for bear.",
+                "Alioth (ε UMa): The brightest star in the constellation, located about 80 light-years away.",
+                "Mizar and Alcor (ζ UMa and 80 UMa): A famous naked-eye double star in the handle of the Big Dipper. Mizar was the first double star discovered with a telescope and the first spectroscopic binary identified. Mizar is actually a quadruple system, while Alcor is also a binary, making six stars in total.",
+                "Ursa Major Moving Group: Five of the seven stars forming the Big Dipper share a common motion through space. Dubhe and Alkaid are not members of this group.",
+                "M81 and M82: A bright spiral galaxy and a starburst galaxy located about 12 million light-years away.",
+                "M101 (the Pinwheel Galaxy): A large face-on spiral galaxy roughly 21 million light-years away.",
+                "M97 (the Owl Nebula): A planetary nebula located within Ursa Major."
+            ],
+            "interestingFact": "The famous Hubble Deep Field image, captured in 1995, revealed thousands of distant galaxies in what appeared to be an almost empty patch of sky. This tiny region lies within Ursa Major, showing how a seemingly dark area of the night sky can contain countless distant galaxies."
+        },
+        "mythology": {
+            "origin": "Greek mythology, with the story of Callisto preserved in ancient Greek and Roman sources.",
+            "story": "Callisto was a beautiful nymph who followed the goddess Artemis. Zeus fell in love with her, but his actions eventually brought tragedy upon her. In different versions of the story, Hera or Artemis transformed Callisto into a bear. Years later, her own son Arcas encountered her while hunting, unaware that the bear was his mother. Just as he was about to attack, Zeus intervened and placed them both in the heavens as Ursa Major and Ursa Minor. Some versions explain that Hera, still angry, prevented the bears from ever reaching the ocean, which was used to explain why these northern constellations never sink below the horizon."
+        },
+        "lore": {
+            "cultures": [
+                {
+                    "name": "Indian (Saptarishi)",
+                    "story": "In Indian tradition, the seven prominent stars of the Big Dipper are known as the Saptarishi, meaning the Seven Sages. Together, they form the Saptarishi Mandala. The stars Mizar and Alcor are associated with the sage Vasishtha and his wife Arundhati. Their close position in the sky has made them symbols of companionship, loyalty and marital devotion."
+                },
+                {
+                    "name": "Tamil",
+                    "story": "In Tamil wedding traditions, a ritual known as Arundhati Kaattal involves showing the newly married couple the star Arundhati. The star represents devotion and faithfulness, drawing from the story of Arundhati and the sage Vasishtha. The term Vadameen is also used in some discussions of northern stars, although its precise association varies."
+                },
+                {
+                    "name": "Arabic",
+                    "story": "The close pair Mizar and Alcor was traditionally imagined as a horse and its rider. Alcor's Arabic name, al-Suhā, means the forgotten or overlooked one. Because the two stars appear so close together, the pair was also used as a test of eyesight."
+                },
+                {
+                    "name": "Chinese",
+                    "story": "In Chinese astronomy, the Big Dipper is known as the Northern Dipper, or Bei Dou. It holds an important place in traditional cosmology and Daoist belief, where it is associated with fate, destiny and the length of human life."
+                },
+                {
+                    "name": "Native American (Mi'kmaq and related traditions)",
+                    "story": "In several Indigenous traditions of northeastern North America, the stars of the Big Dipper form a great bear pursued by hunters. As the seasons change, the bear appears to travel across the sky, and the story connects its celestial journey with the changing seasons. The details differ among Indigenous communities."
+                }
+            ]
+        }
+    },
+    {
+        "id": "UMi",
+        "name": "Ursa Minor",
+        "description": "The Little Bear, anchored by Polaris at the end of its tail.",
+        "hemisphere": "Northern",
+        "symbol": "🧭",
+        "overview": "Ursa Minor is a faint constellation whose importance comes from one remarkable star: Polaris. Located at the end of the Little Dipper's handle, Polaris lies very close to the north celestial pole. As a result, it appears almost stationary while the other stars seem to circle around it. Ursa Minor is easier to find by following the Pointer Stars of the Big Dipper.",
+        "astronomy": {
+            "family": "Ursa Major family",
+            "area": "About 256 square degrees",
+            "brightestStar": "Polaris (α UMi), magnitude about 2.0.",
+            "notableStars": [
+                "Polaris (α UMi): A Cepheid variable star and part of a triple-star system, roughly 430 light-years away. Despite its importance, it is not among the brightest stars in the night sky.",
+                "Kochab (β UMi) and Pherkad (γ UMi): Known together as the Guardians of the Pole. In ancient times, Kochab was closer to the north celestial pole than Polaris.",
+                "Ursa Minor Dwarf Galaxy: A faint dwarf galaxy that is a satellite of the Milky Way."
+            ],
+            "interestingFact": "Polaris has not always been the North Star, and it will not remain so forever. Earth's axis slowly wobbles in a movement called precession, completing a cycle in roughly 26,000 years. This causes the north celestial pole to shift across the sky. Polaris is expected to be closest to the pole around the year 2100, while in ancient times other stars, including Kochab, were closer."
+        },
+        "mythology": {
+            "origin": "Greek mythology, with traditions connecting the constellation to Phoenician navigation.",
+            "story": "In one Greek tradition, Ursa Minor is associated with the story of Callisto and her son Arcas, who were transformed into bears and placed in the heavens. Another version connects the constellation to Cynosura, a nymph who cared for the infant Zeus. Grateful for her care, Zeus placed her among the stars. Ancient Greek writers also described how Phoenician sailors used the stars of Ursa Minor to navigate at sea. The constellation became especially important to sailors because it contains Polaris, the star that marks the direction of the north celestial pole."
+        },
+        "lore": {
+            "cultures": [
+                {
+                    "name": "Indian (Dhruva)",
+                    "story": "In Indian tradition, Polaris is associated with Dhruva, the devoted young prince whose name means the steadfast or unmoving one. According to the Puranic story, Dhruva was treated unfairly in his father's kingdom. Determined to find a place where he would always be remembered, he went into the forest and performed severe austerities. Lord Vishnu was moved by his devotion and granted him an eternal place in the heavens. Dhruva became the pole star, shining steadily while the other stars appear to circle around it."
+                },
+                {
+                    "name": "Tamil",
+                    "story": "The story of Dhruva is also known in Tamil-speaking Hindu traditions. The pole star is associated with steadfastness and devotion, and the idea of an unmoving star carries strong symbolic meaning. In some Hindu wedding traditions, the pole star is pointed out to the newly married couple as a symbol of stability."
+                },
+                {
+                    "name": "Chinese",
+                    "story": "In traditional Chinese cosmology, the region around the north celestial pole was regarded as the centre of the heavens. It was associated with the emperor and the Purple Forbidden Enclosure, a celestial region representing the imperial palace. Because Earth's axis slowly shifts, the star regarded as the pole star changed over different historical periods."
+                }
+            ]
+        }
+    },
+    {
+        "id": "Lyr",
+        "name": "Lyra",
+        "description": "A tiny constellation with a brilliant blue-white jewel, the legendary lyre of Orpheus.",
+        "hemisphere": "Northern",
+        "symbol": "🎵",
+        "overview": "Lyra is a small constellation that is easy to recognise because of its brilliant star Vega, one of the brightest stars in the night sky. Vega forms part of the famous Summer Triangle alongside Deneb in Cygnus and Altair in Aquila. Below Vega, a small parallelogram of stars outlines the body of the ancient lyre.",
+        "astronomy": {
+            "family": "Hercules family",
+            "area": "About 286 square degrees",
+            "brightestStar": "Vega (α Lyr), magnitude about 0.03.",
+            "notableStars": [
+                "Vega (α Lyr): A bright blue-white star about 25 light-years away. It rotates so quickly that it is noticeably flattened and has a surrounding disk of dust first detected by the IRAS satellite in 1983.",
+                "Sheliak (β Lyr): An eclipsing binary star and the prototype of its own class of variable stars. Its variability was discovered by John Goodricke in 1784.",
+                "Epsilon Lyrae (the Double Double): A remarkable star system made up of two visible pairs. Each pair is itself a close binary, making it a popular telescope target.",
+                "RR Lyrae: The prototype of a class of pulsating variable stars used by astronomers as distance indicators.",
+                "M57 (the Ring Nebula): A planetary nebula about 2,300 light-years away and one of the most popular objects for backyard telescopes."
+            ],
+            "interestingFact": "Because of Earth's axial precession, Vega was once the pole star around 12,000 BCE and will become the pole star again around 13,700 CE. It has also played an important role in astronomy as a reference point for measuring stellar brightness."
+        },
+        "mythology": {
+            "origin": "Greek mythology, particularly the story of Orpheus and his lyre.",
+            "story": "According to Greek mythology, Hermes created the first lyre using a tortoise shell and gave it to Apollo. Apollo later gifted the instrument to Orpheus, a musician whose melodies were so beautiful that animals, trees and even stones responded to his music. When Orpheus travelled into the underworld to rescue his beloved Eurydice, his music moved even the rulers of the dead. After his tragic death, his lyre was placed among the stars by the gods or the Muses, preserving his music in the heavens forever."
+        },
+        "lore": {
+            "cultures": [
+                {
+                    "name": "Chinese and Japanese",
+                    "story": "In a famous East Asian legend, Vega represents the Weaving Girl, known as Zhinü in China and Orihime in Japan. She fell in love with the Cowherd, represented by Altair, but their love angered the heavenly authorities. They were separated by the Milky Way, with only a single meeting allowed each year. According to the legend, magpies form a bridge across the river of stars so the lovers can reunite. The story is celebrated through the Chinese Qixi Festival and the Japanese Tanabata Festival."
+                },
+                {
+                    "name": "Arabic",
+                    "story": "The name Vega comes from the Arabic phrase al-nasr al-wāqiʿ, commonly translated as the falling or swooping eagle or vulture. The nearby star Altair has a related name meaning the flying eagle, forming part of an older Arabic bird-shaped star tradition."
+                },
+                {
+                    "name": "Indian and Tamil sky traditions",
+                    "story": "Unverified: Vega is sometimes identified with Abhijit, an additional lunar mansion found in older Indian lists of 28 nakshatras. A distinct, independently documented Tamil tradition specifically associated with the constellation Lyra is not established in the sources used for this archive."
+                }
+            ]
+        }
+    },
+    {
+        "id": "Cyg",
+        "name": "Cygnus",
+        "description": "A swan flying down the Milky Way, with the Northern Cross as its body.",
+        "hemisphere": "Northern",
+        "symbol": "🦢",
+        "overview": "Cygnus is imagined as a swan flying along the glowing band of the Milky Way, with the bright star Deneb marking its tail. Its brightest stars form the Northern Cross, an asterism that is often easier to recognise than the full constellation. This region of the sky is rich in nebulae, star clusters and distant astronomical objects, including a famous black hole.",
+        "astronomy": {
+            "family": "Hercules family",
+            "area": "About 804 square degrees",
+            "brightestStar": "Deneb (α Cyg), magnitude about 1.25.",
+            "notableStars": [
+                "Deneb (α Cyg): A supergiant roughly 2,600 light-years away and one of the most luminous stars visible to the naked eye. Its name comes from the Arabic word for tail.",
+                "Albireo (β Cyg): A famous gold-and-blue double star about 430 light-years away, often admired through small telescopes. Whether the two stars are physically bound remains uncertain.",
+                "61 Cygni: A nearby binary star system whose parallax was measured by Friedrich Bessel in 1838, providing the first successful measurement of the distance to another star.",
+                "Cygnus X-1: A black hole with a supergiant companion, located about 7,200 light-years away. It was discovered as an X-ray source in 1964.",
+                "Veil Nebula: A large supernova remnant spread across several degrees of the sky.",
+                "North America Nebula: An emission nebula whose shape resembles the continent of North America."
+            ],
+            "interestingFact": "Cygnus X-1 became famous through a scientific wager between Stephen Hawking and Kip Thorne in 1974. Hawking bet that the object was not a black hole, while Thorne believed that it was. As evidence grew stronger, Hawking conceded the bet in 1990. The region around Cygnus and Lyra was also studied extensively by NASA's Kepler Space Telescope in its search for planets beyond our Solar System."
+        },
+        "mythology": {
+            "origin": "Greek mythology, with several different swan stories associated with the constellation.",
+            "story": "The swan of Cygnus has been connected with several Greek myths. In one story, Zeus transformed himself into a swan to approach Leda, the queen of Sparta. Another tale tells of Cycnus, a grieving friend of Phaethon, who was transformed into a swan after mourning his friend's tragic death. Other versions connect the constellation with the soul of Orpheus. Over time, these stories became associated with the celestial swan, although no single myth is universally accepted as the constellation's origin."
+        },
+        "lore": {
+            "cultures": [
+                {
+                    "name": "Arabic",
+                    "story": "The bright star Deneb gets its name from the Arabic phrase Dhanab al-Dajājah, meaning the tail of the hen. This name reflects an older Arabic interpretation of the stars as part of a bird."
+                },
+                {
+                    "name": "Chinese and Japanese",
+                    "story": "Unverified: Some modern retellings of the Qixi and Tanabata love story place Deneb among the stars associated with the bridge of magpies that allows the Weaving Girl and the Cowherd to meet. The exact role of Deneb in the older versions of the legend is uncertain."
+                },
+                {
+                    "name": "Indian and Tamil sky traditions",
+                    "story": "Unverified: A distinct traditional Indian or Tamil figure associated specifically with the constellation Cygnus is not established in the sources used for this archive."
+                }
+            ]
+        }
+    },
+    {
+        "id": "And",
+        "name": "Andromeda",
+        "description": "A chained princess in the sky, pointing the way to our nearest large galactic neighbour.",
+        "hemisphere": "Northern",
+        "symbol": "⛓️",
+        "overview": "Andromeda stretches away from the corner of the Great Square of Pegasus in a line of stars. Its greatest attraction is not a star but a galaxy: the Andromeda Galaxy, also known as M31. Under dark skies, it can be seen with the naked eye as a faint patch of light. Located about 2.5 million light-years away, it is one of the most distant objects visible without optical equipment.",
+        "astronomy": {
+            "family": "Perseus family",
+            "area": "About 722 square degrees",
+            "brightestStar": "Alpheratz (α And), magnitude about 2.1.",
+            "notableStars": [
+                "Alpheratz (α And): A star about 97 light-years away that was historically shared with Pegasus, where it was also known as δ Pegasi.",
+                "Mirach (β And): A red giant located about 200 light-years away.",
+                "Almach (γ And): A famous gold-and-blue double star that is part of a multiple-star system.",
+                "Andromeda Galaxy (M31): A large spiral galaxy about 2.5 million light-years away, containing roughly a trillion stars according to some estimates.",
+                "M32 and M110: Two satellite galaxies associated with the Andromeda Galaxy.",
+                "NGC 7662 (the Blue Snowball): A planetary nebula located within the constellation."
+            ],
+            "interestingFact": "The Andromeda Galaxy is moving towards the Milky Way at roughly 100 kilometres per second. For many years, astronomers described a future collision between the two galaxies as inevitable in about four to five billion years. However, a 2025 study suggested that the probability of such a collision over the next 10 billion years may be closer to 50-50, making the galaxies' long-term future less certain than previously thought."
+        },
+        "mythology": {
+            "origin": "Greek mythology, as part of the Perseus cycle involving Cassiopeia, Cepheus, Perseus and Cetus.",
+            "story": "Andromeda was the daughter of King Cepheus and Queen Cassiopeia. When her mother boasted that their family was more beautiful than the sea nymphs, Poseidon sent the sea monster Cetus to punish their kingdom. An oracle declared that Andromeda had to be sacrificed to save the people. She was chained to a rock beside the sea, waiting for the monster to arrive. Just then, the hero Perseus appeared after his victory over Medusa. He defeated Cetus and rescued Andromeda, eventually marrying her. In honour of her story, Athena placed Andromeda among the stars."
+        },
+        "lore": {
+            "cultures": [
+                {
+                    "name": "Persian and Arabic astronomy",
+                    "story": "The Andromeda Galaxy was described as a small cloud by the Persian astronomer Abd al-Rahman al-Sufi in his Book of Fixed Stars, written in 964 CE. This is one of the earliest known written descriptions of the galaxy. The star Alpheratz also carries an Arabic-derived name meaning the navel of the mare, reflecting its historical association with the constellation Pegasus."
+                },
+                {
+                    "name": "Indian and Tamil sky traditions",
+                    "story": "Unverified: Some modern star-identification lists associate Alpheratz with the nakshatra Uttara Bhadrapada, known as Uthirattathi in Tamil. Traditional nakshatra boundaries and star identifications vary between sources."
+                },
+                {
+                    "name": "Chinese",
+                    "story": "Unverified: Some astronomical references place stars from Andromeda within the Chinese lunar mansion Kui. The precise historical associations of the individual stars require further confirmation."
+                }
+            ]
+        }
+    },
+    {
+        "id": "Tau",
+        "name": "Taurus",
+        "description": "The celestial bull, carrying the Pleiades, the Hyades and the remnant of a supernova seen in 1054.",
+        "hemisphere": "Northern",
+        "symbol": "🐂",
+        "overview": "Taurus is a zodiac constellation recognised by its V-shaped face, formed by the Hyades star cluster, its bright orange eye Aldebaran and its long horns. The famous Pleiades cluster appears near its shoulder. Taurus contains two prominent open clusters, the remains of a historic supernova and a major region of star formation.",
+        "astronomy": {
+            "family": "Zodiac family",
+            "area": "About 797 square degrees",
+            "brightestStar": "Aldebaran (α Tau), magnitude about 0.85, slightly variable.",
+            "notableStars": [
+                "Aldebaran (α Tau): An orange giant about 65 light-years away. Although it appears to belong to the Hyades cluster, it is actually much closer to Earth. Its name comes from the Arabic for the follower because it follows the Pleiades across the sky.",
+                "Elnath (β Tau): The star marking the northern tip of the bull's horn, located near the border with Auriga. It was historically counted as part of Auriga as well.",
+                "Pleiades (M45): An open star cluster about 440 light-years away, with six or seven stars commonly visible to the naked eye.",
+                "Hyades: The closest open star cluster to Earth, located about 150 light-years away.",
+                "Crab Nebula (M1): The remnant of the supernova observed in 1054, located about 6,500 light-years away. It contains a pulsar at its centre that spins roughly 30 times per second.",
+                "T Tauri: A very young, variable star that serves as the prototype of a class of young stars."
+            ],
+            "interestingFact": "In 1054, Chinese astronomers recorded a bright guest star in the region of Taurus. It remained visible in daylight for several weeks. The object was a supernova, and its expanding remains are now known as the Crab Nebula. The nebula became the first object to be identified as the remnant of a historically recorded supernova."
+        },
+        "mythology": {
+            "origin": "Greek mythology, with older Mesopotamian traditions connecting the region with a celestial bull.",
+            "story": "One of the best-known Greek stories identifies Taurus with Zeus, who transformed himself into a magnificent white bull. In this form, he approached Europa, a Phoenician princess, who was captivated by the gentle creature. When Europa climbed onto the bull's back, Zeus carried her across the sea to the island of Crete, where he revealed his true identity. Their story became one of the famous myths associated with the constellation. Other ancient traditions connected the celestial bull with different figures, so the story of Europa is not the only interpretation."
+        },
+        "lore": {
+            "cultures": [
+                {
+                    "name": "Mesopotamian",
+                    "story": "The bull was an important celestial figure in ancient Mesopotamian astronomy. Babylonian traditions recognised a Bull of Heaven in this region of the sky. The figure is often connected with the Bull of Heaven from the Epic of Gilgamesh, in which a divine bull is sent to punish the hero Gilgamesh and his companion Enkidu."
+                },
+                {
+                    "name": "Indian and Tamil: Krittika and Rohini",
+                    "story": "The Pleiades are known in Indian tradition as Krittika and in Tamil as Karthigai or Aru Meen, meaning six stars. They are associated with six celestial mothers who cared for the child Murugan, also known as Kartikeya. The six mothers nurtured him, and he became the beloved deity Murugan in Tamil tradition. The Tamil festival Karthigai Deepam is associated with the Karthigai star and the month of Karthigai. Aldebaran is associated with the nakshatra Rohini."
+                },
+                {
+                    "name": "Japanese",
+                    "story": "The Pleiades are known in Japan as Subaru, a name meaning gathered together. The cluster's appearance as a close group of stars inspired the name, which later became famous through the Japanese automobile manufacturer Subaru. Its logo features a group of stars representing the Pleiades."
+                },
+                {
+                    "name": "Māori",
+                    "story": "The Pleiades are known to the Māori people as Matariki. Their first rising in the dawn sky marks the beginning of the Māori New Year. Matariki is a time for remembering those who have passed away, celebrating the present and looking forward to the future. The occasion is now recognised as a public holiday in New Zealand."
+                },
+                {
+                    "name": "Chinese",
+                    "story": "Chinese astronomers recorded the brilliant guest star of 1054 near the southern horn of Taurus. Their observations provide one of the important historical records that helped astronomers identify the Crab Nebula as the remains of that ancient stellar explosion."
+                },
+                {
+                    "name": "Prehistoric claims",
+                    "story": "Unverified: Some interpretations suggest that prehistoric cave paintings at Lascaux may depict the Pleiades or the constellation Taurus. These interpretations remain speculative and are not established as historical fact."
+                }
+            ]
+        }
+    },
+    {
+        "id": "Leo",
+        "name": "Leo",
+        "description": "The lion of the spring sky, led by Regulus and a backwards question mark.",
+        "hemisphere": "Northern",
+        "symbol": "🦁",
+        "overview": "Leo is a zodiac constellation whose stars form the shape of a lion. A curved pattern known as the Sickle outlines its head and mane, while a triangle of stars towards the east forms its hindquarters. It is prominent in the evening sky during northern spring and contains several notable galaxies, including the famous Leo Triplet.",
+        "astronomy": {
+            "family": "Zodiac family",
+            "area": "About 947 square degrees",
+            "brightestStar": "Regulus (α Leo), magnitude about 1.35.",
+            "notableStars": [
+                "Regulus (α Leo): A multiple-star system about 79 light-years away. Its main star rotates extremely quickly, completing a rotation in roughly 16 hours, which makes it noticeably flattened. Its name means little king.",
+                "Algieba (γ Leo): A striking pair of orange giant stars located about 130 light-years away.",
+                "Denebola (β Leo): The star marking the lion's tail. Its name comes from the Arabic phrase meaning tail of the lion.",
+                "Wolf 359: A faint red dwarf star only about 7.9 light-years away, making it one of the nearest stars to the Sun.",
+                "Leo Triplet: A group of three spiral galaxies, M65, M66 and NGC 3628, located about 35 million light-years away.",
+                "M95 and M96: Two spiral galaxies belonging to a separate galaxy group in Leo."
+            ],
+            "interestingFact": "The Leonid meteor shower appears to radiate from the direction of Leo. It is produced by debris left behind by comet Tempel-Tuttle, which returns roughly every 33 years. In 1833, the Leonids produced an extraordinary meteor storm in which thousands of meteors seemed to fall across the sky. The event helped astronomers understand that meteor showers originate from material moving through space."
+        },
+        "mythology": {
+            "origin": "Greek mythology, particularly the story of the Nemean Lion and the hero Heracles.",
+            "story": "The Nemean Lion was a terrifying creature whose golden hide could not be pierced by ordinary weapons. It lived near the town of Nemea and terrorised the surrounding region. Heracles was given the task of defeating the beast as the first of his twelve labours. After discovering that his weapons could not harm it, he fought the lion with his bare hands and eventually strangled it. He then used the lion's own claws to remove its impenetrable hide. The mighty creature was later placed among the stars, becoming the constellation Leo."
+        },
+        "lore": {
+            "cultures": [
+                {
+                    "name": "Mesopotamian",
+                    "story": "Long before the Greek story of Heracles and the Nemean Lion, ancient Babylonian astronomers recognised a lion in this region of the sky. The constellation appears in Babylonian astronomical records under the name MUL.UR.GU.LA, showing that the celestial lion has a much older history."
+                },
+                {
+                    "name": "Persian",
+                    "story": "Unverified: Regulus is sometimes described in modern popular accounts as one of the four Royal Stars of ancient Persia. This association is repeated in many sources, but its historical basis is uncertain."
+                },
+                {
+                    "name": "Egyptian",
+                    "story": "Unverified: Some modern accounts connect Leo with the annual flooding of the Nile. However, the more firmly established Egyptian astronomical association with the Nile's seasonal flooding involves Sirius rather than Leo."
+                },
+                {
+                    "name": "Indian and Tamil sky traditions",
+                    "story": "In Indian astronomy, Leo is known as Simha, corresponding to Simmam in Tamil. Regulus is commonly associated with the nakshatra Magha, known as Magam in Tamil. Nearby stars are associated with Purva Phalguni (Pooram) and Uttara Phalguni (Uthiram). The Tamil solar month Aavani corresponds to the Sun's passage through Simha. Masi Magam is also associated with the Magha nakshatra."
+                }
+            ]
+        }
+    }
+]
+
+

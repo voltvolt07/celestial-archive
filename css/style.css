@@ -1,0 +1,131 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #050914;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    padding: 25px 50px;
+    border-bottom: 1px solid #202a40;
+    background-color: #080f20;
+}
+
+header h1 {
+    font-size: 24px;
+    letter-spacing: 4px;
+    color: #d9c6ff;
+}
+
+header p {
+    margin-top: 8px;
+    color: #9ba9c4;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+main {
+    padding: 40px;
+}
+
+#sky {
+    min-height: calc(100vh - 120px);
+    background: radial-gradient(
+        ellipse at center,
+        #0b1730 0%,
+        #050914 75%
+    );
+    border: 1px solid #263653;
+    border-radius: 14px;
+    padding: 25px;
+    text-align: left;
+}
+
+#sky h2 {
+    color: #e0d4ff;
+    margin-bottom: 10px;
+}
+
+#sky p {
+    color: #9ba9c4;
+}
+
+#celestial-map {
+    width: 100%;
+    min-height: 600px;
+    margin-top: 20px;
+}
+
+#constellation-explorer {
+    margin-top: 35px;
+    padding: 30px;
+    background-color: #0a1327;
+    border: 1px solid #263653;
+    border-radius: 12px;
+}
+
+#constellation-explorer h2 {
+    color: #e0d4ff;
+    margin-bottom: 10px;
+}
+
+#constellation-explorer > p {
+    color: #9ba9c4;
+    margin-bottom: 25px;
+}
+
+#constellation-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.constellation-button {
+    background-color: #172540;
+    color: #d9c6ff;
+    border: 1px solid #344568;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.constellation-button.active {
+    background: rgba(151, 120, 255, 0.2);
+    border: 1px solid #a78bfa;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(151, 120, 255, 0.35);
+    transform: translateY(-2px);
+}
+
+.constellation-button:hover {
+    background-color: #344568;
+    transform: translateY(-2px);
+}
+
+#constellation-details {
+    padding: 25px;
+    background-color: #111d35;
+    border-radius: 10px;
+    border: 1px solid #263653;
+    color: #ffffff;
+}
+
+#constellation-details h3 {
+    color: #d9c6ff;
+    margin-bottom: 12px;
+}
+
+#constellation-details p {
+    color: #aab8d0;
+    line-height: 1.7;
+}

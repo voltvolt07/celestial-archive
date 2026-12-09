@@ -1,0 +1,93 @@
+
+.back-link {
+    display: inline-block;
+    color: #c5b4f0;
+    text-decoration: none;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: #ffffff;
+}
+
+#constellation-profile {
+    max-width: 1000px;
+    margin: auto;
+}
+
+#profile-header {
+    padding: 45px;
+    background: radial-gradient(
+        ellipse at top right,
+        #26345c,
+        #0a1327 70%
+    );
+    border: 1px solid #344568;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+#profile-symbol {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+#profile-name {
+    color: #e4d9ff;
+    font-size: 42px;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+#profile-description {
+    color: #b9a5e8;
+    font-size: 16px;
+    margin-bottom: 22px;
+}
+
+#profile-overview {
+    color: #c0cce0;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 750px;
+}
+
+.profile-section {
+    padding: 30px;
+    margin-bottom: 22px;
+    background-color: #0a1327;
+    border: 1px solid #263653;
+    border-radius: 12px;
+}
+
+.profile-section h3 {
+    color: #d9c6ff;
+    font-size: 20px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+#astronomy-content,
+#mythology-content,
+#lore-content {
+    color: #b8c5da;
+    line-height: 1.9;
+}
+
+.profile-section p {
+    margin-bottom: 12px;
+}
+
+.profile-section strong {
+    color: #e0d4ff;
+}
+
+.profile-section ul {
+    padding-left: 25px;
+    margin: 12px 0 20px;
+}
+
+.profile-section li {
+    margin-bottom: 8px;
+}

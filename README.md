@@ -126,5 +126,3 @@ This project is still a work in progress. There are quite a few things I'd like 
 
 ---
 
-**Built as a learning project, with curiosity about the universe and a lot of things still left to explore.**
-
